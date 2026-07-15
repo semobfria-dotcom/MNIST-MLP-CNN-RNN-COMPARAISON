@@ -40,5 +40,4 @@ python train_compare.py
 
 ## Author
 
-Mouctar — Master's student, School of Computer Science and Technology,
-Harbin Institute of Technology, Shenzhen.
+Mouctar BAH (Student ID: 25SF52008) — Master's student, School of Information Science and Technology, Harbin Institute of Technology, Shenzhen.
